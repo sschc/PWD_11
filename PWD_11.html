@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata Mahasiswa</title>
+
+    <style>
+        body{
+            background: #e6e6e6;
+            font-family: Arial;
+        }
+
+        #container{
+            width: 750px;
+            background: white;
+            margin: 30px auto;
+            padding: 20px 40px;
+        }
+
+        
+        #header{
+            display: flex;
+            align-items: center;
+        }
+        #header img{
+            width: 100px;
+        }
+
+        #judul-box{
+            text-align: center;
+            margin-left: 20px;
+        }
+
+        #judul1{
+            font-family: "Times New Roman";
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        #judul2{
+            font-family: "Times New Roman";
+            font-style: italic;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: 8px;   
+        }
+
+        
+        #garis{
+            border: 2px solid blue;
+            margin: 15px 0;
+        }
+
+       
+        #judul-form{
+            text-align: center;
+            font-family: "Times New Roman";
+            font-weight: bold;
+            margin-bottom: 15px;
+            position: relative;
+            left: -75px;
+        }
+
+        
+        .label{
+            font-family: "Times New Roman";
+            font-size: 15px;
+            font-weight: bold;
+            display: inline-block;
+            width: 130px;
+            vertical-align: top;
+        }
+
+        
+        .colon{
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        
+        .input-text{
+            width: 280px;
+            height: 25px;
+            border: 1px solid black;
+            margin-bottom: 7px;
+        }
+
+        .input-alamat{
+            width: 380px;
+            height: 70px;
+            border: 1px solid black;
+            margin-bottom: 7px;
+        }
+
+        
+        #btn{
+            margin-left: 170px;
+            margin-top: 10px;
+        }
+
+        #btn button{
+            padding: 5px 25px;
+            border: 1px solid black;
+            background: #dcdcdc;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="container">
+
+    <!-- HEADER -->
+    <div id="header">
+        <img src="logo univ.png" alt="logo">
+        <div id="judul-box">
+            <div id="judul1">UNIVERSITAS INDRAPRASTA PGRI<br>(UNINDRA)</div>
+            <div id="judul2">Jl. Nangka No.58 Tanjung Barat - Jaksel</div>
+        </div>
+    </div>
+
+    <!-- GARIS BIRU -->
+    <hr id="garis">
+
+    <!-- JUDUL FORM -->
+    <div id="judul-form">BIODATA MAHASISWA</div>
+
+    <!-- FORM -->
+    <form>
+
+        <label class="label">NAMA</label>
+        <span class="colon"> : </span>
+        <input type="text" class="input-text"><br>
+
+        <label class="label">ALAMAT</label>
+        <span class="colon"> : </span>
+        <textarea class="input-alamat"></textarea><br>
+
+        <label class="label">TANGGAL LAHIR</label>
+        <span class="colon"> : </span>
+        <input type="date" class="input-text"><br>
+
+        <label class="label">TELP</label>
+        <span class="colon"> : </span>
+        <input type="text" class="input-text"><br>
+
+        <label class="label">EMAIL</label>
+        <span class="colon"> : </span>
+        <input type="email" class="input-text"><br>
+
+        <div id="btn">
+            <button type="submit">SIMPAN</button>
+            <button type="reset">BATAL</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
